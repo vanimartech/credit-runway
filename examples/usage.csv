@@ -1,0 +1,7 @@
+date,action,quantity
+2026-06-01,publish,3
+2026-06-02,image,10
+2026-06-03,preview,8
+2026-06-05,publish,5
+2026-06-08,traffic_gb,1.2
+2026-06-10,requests,20000

@@ -1,0 +1,13 @@
+{
+  "credits": 300,
+  "reserve": 30,
+  "start": "2026-06-01",
+  "end": "2026-06-30",
+  "rates": {
+    "publish": {"credits": 12},
+    "preview": {"credits": 0},
+    "traffic_gb": {"credits": 15},
+    "image": {"credits": 4},
+    "requests": {"credits": 3, "per": 10000}
+  }
+}
